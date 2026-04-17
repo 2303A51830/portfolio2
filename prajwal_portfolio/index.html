@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prajwal Ramagiri — UI/UX Designer & Front-End Developer</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">PR<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── MOBILE MENU ── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#experience" class="mob-link">Experience</a></li>
+      <li><a href="#certifications" class="mob-link">Certs</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">DESIGN</div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot-green"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="line-reveal">Ramagiri</span>
+        <span class="line-reveal delay-1">Prajwal</span>
+      </h1>
+      <div class="hero-tags">
+        <span class="tag">UI/UX Designer</span>
+        <span class="tag">Front-End Developer</span>
+        <span class="tag">CSE Student</span>
+      </div>
+      <p class="hero-quote fade-in-up delay-2">
+        "Designing clean digital experiences and visual content<br>
+        with growing interest in AI and data-driven design."
+      </p>
+      <div class="hero-cta fade-in-up delay-3">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-social">
+      <a href="https://www.linkedin.com/in/prajwal-ramagiri" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+      <a href="https://github.com/2203a54029" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <a href="https://www.credly.com/users/prajwal-ramagiri.1530e248" target="_blank" rel="noopener" aria-label="Credly">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4.5a2.25 2.25 0 110 4.5 2.25 2.25 0 010-4.5zM12 19a7 7 0 110-14 7 7 0 010 14z"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-intro">
+            I am Prajwal Ramagiri, a <em>3rd-year Computer Science student</em> at SR University, Warangal with a strong interest in UI/UX design and front-end development.
+          </p>
+          <p>
+            I have experience building e-commerce websites and creating user-friendly digital interfaces. I also completed an IBM internship, where I gained practical exposure to real-world projects and teamwork.
+          </p>
+          <p>
+            I enjoy designing clean, structured, and visually engaging content. I am particularly interested in combining design, data visualization, and AI to create meaningful digital experiences.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label">Location</span>
+              <span class="detail-value">Warangal, Telangana</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Education</span>
+              <span class="detail-value">B.Tech CSE — SR University</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">GPA</span>
+              <span class="detail-value">6.79 / 10.0</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Batch</span>
+              <span class="detail-value">Nov 2023 – Apr 2027</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="card-inner">
+              <div class="card-icon">✦</div>
+              <h3>Design Philosophy</h3>
+              <p>Clean, purposeful, and human-centered design that solves real problems beautifully.</p>
+            </div>
+          </div>
+          <div class="about-card accent">
+            <div class="card-inner">
+              <div class="card-icon">◈</div>
+              <h3>Soft Skills</h3>
+              <p>Teamwork · Leadership · Effective Communication · Emotional Intelligence · Adaptability</p>
+            </div>
+          </div>
+          <div class="about-card dark">
+            <div class="card-inner">
+              <div class="card-icon">⬡</div>
+              <h3>Focus Areas</h3>
+              <p>AI × Design · Data Visualization · Digital Experiences</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <h2 class="section-title">Skills & Expertise</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🎨</span> Design Skills
+          </h3>
+          <div class="skill-pills">
+            <span class="pill">UI/UX Design</span>
+            <span class="pill">Prototyping</span>
+            <span class="pill">Visual Hierarchy</span>
+            <span class="pill">Infographic Design</span>
+            <span class="pill">Figma</span>
+            <span class="pill">Canva</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">💻</span> Technical Skills
+          </h3>
+          <div class="skill-pills">
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">Python</span>
+            <span class="pill">Machine Learning</span>
+            <span class="pill">Data Science</span>
+            <span class="pill">Data Analytics</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🛠</span> Tools & Platforms
+          </h3>
+          <div class="skill-pills">
+            <span class="pill">Figma</span>
+            <span class="pill">Canva</span>
+            <span class="pill">VS Code</span>
+            <span class="pill">GitHub</span>
+            <span class="pill">Microsoft Word</span>
+            <span class="pill">PowerPoint</span>
+            <span class="pill">Excel</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Skill bars -->
+      <div class="skill-bars">
+        <div class="skill-bar-item" data-skill="UI/UX Design" data-level="85">
+          <div class="bar-label"><span>UI/UX Design</span><span class="bar-pct">85%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="--w: 85%"></div></div>
+        </div>
+        <div class="skill-bar-item" data-skill="HTML/CSS" data-level="90">
+          <div class="bar-label"><span>HTML / CSS</span><span class="bar-pct">90%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="--w: 90%"></div></div>
+        </div>
+        <div class="skill-bar-item" data-skill="JavaScript" data-level="70">
+          <div class="bar-label"><span>JavaScript</span><span class="bar-pct">70%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="--w: 70%"></div></div>
+        </div>
+        <div class="skill-bar-item" data-skill="Figma" data-level="80">
+          <div class="bar-label"><span>Figma</span><span class="bar-pct">80%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="--w: 80%"></div></div>
+        </div>
+        <div class="skill-bar-item" data-skill="Python" data-level="65">
+          <div class="bar-label"><span>Python</span><span class="bar-pct">65%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="--w: 65%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-num">01</div>
+          <div class="project-badge">Web Dev</div>
+          <h3 class="project-title">E-Commerce Website</h3>
+          <p class="project-desc">
+            Designed and developed a fully responsive e-commerce website with a focus on clean UI and user-friendly navigation. Implemented structured product pages, interactive layout design and a smooth browsing experience.
+          </p>
+          <div class="project-highlights">
+            <span>✓ Responsive Design</span>
+            <span>✓ Product Pages</span>
+            <span>✓ Clean Navigation</span>
+          </div>
+          <div class="project-tools">
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+            <span class="tool-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-num">02</div>
+          <div class="project-badge">UI/UX</div>
+          <h3 class="project-title">UI/UX Design — Figma</h3>
+          <p class="project-desc">
+            Created wireframes and complete UI layouts for a digital interface. Focused heavily on visual hierarchy, usability, and modern aesthetics. Delivered clean, polished interfaces ready for developer handoff.
+          </p>
+          <div class="project-highlights">
+            <span>✓ Wireframing</span>
+            <span>✓ Visual Hierarchy</span>
+            <span>✓ Modern Interfaces</span>
+          </div>
+          <div class="project-tools">
+            <span class="tool-tag">Figma</span>
+            <span class="tool-tag">Prototyping</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">04</span>
+        <h2 class="section-title">Internships & Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <h3>IBM Internship</h3>
+              <span class="tl-badge">Industry</span>
+            </div>
+            <p class="tl-org">IBM</p>
+            <ul class="tl-points">
+              <li>Gained hands-on experience in real-world project environments</li>
+              <li>Improved problem-solving and technical skills in a professional setting</li>
+              <li>Learned effective teamwork and professional communication</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <h3>AICTE / EduSkills Internship</h3>
+              <span class="tl-badge">Virtual</span>
+            </div>
+            <p class="tl-org">AICTE · EduSkills</p>
+            <ul class="tl-points">
+              <li>Completed a structured virtual internship program</li>
+              <li>Learned industry-relevant technical concepts</li>
+              <li>Worked on practical assignments and real-world problem simulations</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ── -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">05</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-year">2023 – 2027</div>
+          <h3>Bachelor of Technology</h3>
+          <p class="edu-sub">Computer Science Engineering</p>
+          <p class="edu-inst">SR University, Warangal, Telangana</p>
+          <div class="edu-gpa">GPA: 6.79 / 10.0</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2021 – 2023</div>
+          <h3>Intermediate (MPC)</h3>
+          <p class="edu-sub">Mathematics, Physics, Chemistry</p>
+          <p class="edu-inst">SR Edu, Hanamkonda, Telangana</p>
+          <div class="edu-gpa">GPA: 7 / 10.0</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2021</div>
+          <h3>SSC</h3>
+          <p class="edu-sub">Secondary School Certificate</p>
+          <p class="edu-inst">SR NHS, Warangal, Telangana</p>
+          <div class="edu-gpa">Score: 100 / 100</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATIONS ── -->
+  <section class="certifications section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">06</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon">🛡️</div>
+          <h3>CCNA: Endpoint Security</h3>
+          <p class="cert-issuer">Cisco</p>
+          <p class="cert-desc">Network security fundamentals, endpoint protection and threat mitigation.</p>
+          <a href="https://www.credly.com/users/prajwal-ramagiri" target="_blank" rel="noopener" class="cert-link">View on Credly ↗</a>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">☁️</div>
+          <h3>AWS Academy Cloud Foundations</h3>
+          <p class="cert-issuer">Amazon Web Services</p>
+          <p class="cert-desc">Cloud computing concepts, AWS services, architecture, and best practices.</p>
+          <a href="https://www.credly.com/users/prajwal-ramagiri" target="_blank" rel="noopener" class="cert-link">View on Credly ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHY HIRE ME ── -->
+  <section class="why section" id="why">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">07</span>
+        <h2 class="section-title">Why I'm a Good Fit</h2>
+        <p class="section-sub">How my skills and interests align with any opportunity.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-num">01</div>
+          <p>Strong interest in UI/UX design and visual content creation</p>
+        </div>
+        <div class="why-item">
+          <div class="why-num">02</div>
+          <p>Experience building user-friendly and responsive websites</p>
+        </div>
+        <div class="why-item">
+          <div class="why-num">03</div>
+          <p>Skilled in Figma and Canva for clean, structured design</p>
+        </div>
+        <div class="why-item">
+          <div class="why-num">04</div>
+          <p>Ability to create visually clear and easy-to-understand content</p>
+        </div>
+        <div class="why-item">
+          <div class="why-num">05</div>
+          <p>Fast learner with strong attention to detail</p>
+        </div>
+        <div class="why-item">
+          <div class="why-num">06</div>
+          <p>Passionate about AI, data visualization, and digital design workflows</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">08</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Open to internships, collaborations, and design opportunities.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <a href="mailto:prajwalramagiri4@gmail.com" class="contact-item">
+            <div class="ci-icon">✉</div>
+            <div class="ci-text">
+              <span class="ci-label">Email</span>
+              <span class="ci-value">prajwalramagiri4@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:+917981397998" class="contact-item">
+            <div class="ci-icon">📞</div>
+            <div class="ci-text">
+              <span class="ci-label">Phone</span>
+              <span class="ci-value">+91-7981397998</span>
+            </div>
+          </a>
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div class="ci-text">
+              <span class="ci-label">Location</span>
+              <span class="ci-value">Warangal, Telangana, India</span>
+            </div>
+          </div>
+          <div class="contact-social-links">
+            <a href="https://www.linkedin.com/in/prajwal-ramagiri" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
+            <a href="https://github.com/2203a54029" target="_blank" rel="noopener" class="social-btn">GitHub</a>
+            <a href="https://www.credly.com/users/prajwal-ramagiri.1530e248" target="_blank" rel="noopener" class="social-btn">Credly</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z"/></svg>
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">PR<span class="dot">.</span></div>
+        <p class="footer-copy">© 2024 Ramagiri Prajwal. Designed & Built with ♥</p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/prajwal-ramagiri" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/2203a54029" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.credly.com/users/prajwal-ramagiri.1530e248" target="_blank" rel="noopener">Credly</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
